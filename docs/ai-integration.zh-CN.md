@@ -10,6 +10,10 @@
 
 分类列表的第一项是主分类，其余是辅助检索标签。一个效果可以属于多个分类，文件夹路径统一为 `effects/<slug>/`。
 
+## 或者，让 AI 通过 MCP 自己取
+
+不复制文件夹也行：把编程助手连到只读 MCP 服务 `https://mcp.effectatlas.com/mcp`。它的工具可以搜索效果（`search_effects`）、读取效果的接入约定和文件（`get_effect`、`read_effect_file`）、给出框架接入指南（`get_integration_guide`），并按你的参数生成文件（`configure_effect`）。发给它「读一下 https://effectatlas.com/zh/mcp.md，帮我接入 Effect Atlas。」，或按 [effectatlas.com/zh/mcp](https://effectatlas.com/zh/mcp) 里你所用客户端的步骤添加。无论哪种方式接入的代码，本指南的其余内容都适用。
+
 ## 告诉 AI 放在哪个页面、想改什么
 
 ```text

@@ -8,7 +8,7 @@ English | [简体中文](README.zh-CN.md)
 53 web motion effects in plain JavaScript, written for your AI to build into your site.
 <!-- catalog-summary:end -->
 
-[Browse the website](https://effectatlas.com) · [Effect directory](effects/README.md) · [AI integration guide](docs/ai-integration.md)
+[Browse the website](https://effectatlas.com) · [Use with AI (MCP)](https://effectatlas.com/mcp) · [Effect directory](effects/README.md) · [AI integration guide](docs/ai-integration.md)
 
 ## Pick an effect and give it to your AI
 
@@ -23,6 +23,16 @@ Adapt it to my existing content and layout, and keep the copyright notice.
 ```
 
 Each folder runs on its own, including from disk. No package install or build step is needed to use an effect. [Integration details and troubleshooting →](docs/ai-integration.md)
+
+## Or connect your coding agent over MCP
+
+Effect Atlas also runs as a read-only MCP server at `https://mcp.effectatlas.com/mcp` (Streamable HTTP, no account or API key). A connected agent can search the effects, set their options and add the code to your project. Send it one line:
+
+```text
+Read https://effectatlas.com/mcp.md and set up Effect Atlas.
+```
+
+Commands and config for Codex, Claude Code, Cursor, Antigravity, Pi, DeepSeek Harness and other clients: [effectatlas.com/mcp](https://effectatlas.com/mcp). Code added this way runs without the connection.
 
 ## Find your way around
 

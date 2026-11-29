@@ -10,6 +10,10 @@ For an agent searching the repository, [catalog.json](../catalog.json) is the st
 
 The first category is the effect's primary group. Other categories are additional discovery tags. Folder paths remain `effects/<slug>/` even when an effect belongs to several categories.
 
+## Or let the agent fetch it over MCP
+
+Instead of copying folders, connect the agent to the read-only MCP server at `https://mcp.effectatlas.com/mcp`. Its tools search the collection (`search_effects`), return an effect's contract and files (`get_effect`, `read_effect_file`), give framework guidance (`get_integration_guide`) and generate files with your options (`configure_effect`). Send the agent `Read https://effectatlas.com/mcp.md and set up Effect Atlas.`, or follow the steps for your client at [effectatlas.com/mcp](https://effectatlas.com/mcp). The rest of this guide applies to code added either way.
+
 ## Give the AI the page and the intended change
 
 ```text

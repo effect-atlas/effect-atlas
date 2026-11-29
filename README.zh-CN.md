@@ -8,7 +8,7 @@
 53 个前端动效，原生 JavaScript 编写，写给你的 AI，让它搭进你的网站。
 <!-- catalog-summary:end -->
 
-[浏览网站](https://effectatlas.com/zh/) · [效果目录](effects/README.zh-CN.md) · [AI 接入指南](docs/ai-integration.zh-CN.md)
+[浏览网站](https://effectatlas.com/zh/) · [用 AI 接入（MCP）](https://effectatlas.com/zh/mcp) · [效果目录](effects/README.zh-CN.md) · [AI 接入指南](docs/ai-integration.zh-CN.md)
 
 ## 选一个效果，交给你的 AI
 
@@ -23,6 +23,16 @@
 ```
 
 每个文件夹都能独立运行，也可以直接从本地文件打开。使用效果不需要安装依赖或构建。[接入细节与常见问题 →](docs/ai-integration.zh-CN.md)
+
+## 或者，让编程助手通过 MCP 接入
+
+Effect Atlas 也是一个只读的 MCP 服务，地址 `https://mcp.effectatlas.com/mcp`（Streamable HTTP，无需账号和 API Key）。连上后，编程助手可以搜索效果、按你要的参数生成代码并接进项目。发给它一句话就行：
+
+```text
+读一下 https://effectatlas.com/zh/mcp.md，帮我接入 Effect Atlas。
+```
+
+Codex、Claude Code、Cursor、Antigravity、Pi、DeepSeek Harness 和其他客户端的命令与配置见 [effectatlas.com/zh/mcp](https://effectatlas.com/zh/mcp)。这样接入的代码，运行时不依赖 MCP 连接。
 
 ## 仓库导航
 
